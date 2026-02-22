@@ -1,0 +1,12 @@
+[
+  {
+    "userkey": "valid",
+    "username": "pbandaru@clopay.com",
+    "password": "Clopay1!"
+  },
+  {
+    "userkey": "invalid",
+    "username": "bbc@gmail.com",
+    "password": "ClopayA1!"
+  }
+]
